@@ -1,0 +1,8 @@
+C:\Users\UCLAB807\source\repos\semana3crear\bin\Debug\semana3crear.exe.config
+C:\Users\UCLAB807\source\repos\semana3crear\bin\Debug\semana3crear.exe
+C:\Users\UCLAB807\source\repos\semana3crear\bin\Debug\semana3crear.pdb
+C:\Users\UCLAB807\source\repos\semana3crear\obj\Debug\semana3crear.csproj.AssemblyReference.cache
+C:\Users\UCLAB807\source\repos\semana3crear\obj\Debug\semana3crear.csproj.CoreCompileInputs.cache
+C:\Users\UCLAB807\source\repos\semana3crear\obj\Debug\semana3crear.exe
+C:\Users\UCLAB807\source\repos\semana3crear\obj\Debug\semana3crear.pdb
+C:\Users\UCLAB807\source\repos\semana3crear\obj\Debug\semana3crear.exe.config
